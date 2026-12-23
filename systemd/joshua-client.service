@@ -1,6 +1,6 @@
 [Unit]
 Description=Joshua Client — gRPC daemon for IV&V hardware validation
-Documentation=https://github.com/SiliconCentric/Joshua-Client
+Documentation=https://github.com/soccentric-joshua/Joshua-Client
 After=network-online.target
 Wants=network-online.target
 StartLimitIntervalSec=60
